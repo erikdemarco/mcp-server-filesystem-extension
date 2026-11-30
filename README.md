@@ -41,7 +41,7 @@ node dist/index.js /path/to/dir1
 Or straight from the package:
 
 ```sh
-npx -y mcp-server-filesystem-extension /path/to/dir
+npx -y github:erikdemarco/mcp-server-filesystem-extension /path/to/dir
 ```
 
 Over Streamable HTTP (binds `127.0.0.1:3001/mcp` by default; set `HOST` and
@@ -65,7 +65,7 @@ Claude Desktop style configuration:
       "command": "npx",
       "args": [
         "-y",
-        "mcp-server-filesystem-extension",
+        "github:erikdemarco/mcp-server-filesystem-extension",
         "/Users/you/Documents",
         "/Users/you/Downloads"
       ]
